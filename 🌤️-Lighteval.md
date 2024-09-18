@@ -1,5 +1,3 @@
-# 🌤️ Lighteval
-
 A lightweight framework for LLM evaluation
 
 LightEval is a lightweight LLM evaluation suite that Hugging Face has been
