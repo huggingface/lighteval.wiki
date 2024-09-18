@@ -1,5 +1,3 @@
-# Saving results
-
 ## Saving results elsewhere
 
 Lighteval will automatically save results and evaluation details in the directory
