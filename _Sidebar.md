@@ -1,4 +1,4 @@
-- [🌤️ Lighteval](Home.md)
+- [🌤️ Lighteval](./Home.md)
 - Getting Started
     - [Installation](Installation.md)
     - [Quicktour](Quicktour.md)
