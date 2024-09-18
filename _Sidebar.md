@@ -1,0 +1,15 @@
+- Lighteval
+- Getting Started
+    - Installation
+    - Quicktour
+- Guides
+    - Saving results
+    - Use the Python API
+    - Adding a custom task
+    - Adding a custom Metric
+    - Using VLLM as backend
+    - Evaluate on Server
+- API Reference
+    - Available Metrics
+    - Available Tasks
+
