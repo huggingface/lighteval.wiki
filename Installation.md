@@ -1,5 +1,3 @@
-# Installation
-
 You can install Lighteval either from PyPi or from source.
 
 ## From PyPi
