@@ -1,5 +1,3 @@
-# Quicktour
-
 We provide two main entry points to evaluate models:
 
 - `lighteval accelerate` : evaluate models on CPU or one or more GPUs using [🤗
@@ -135,19 +133,18 @@ lighteval accelerate \
 
 This will automatically use accelerate to distribute the model across the GPUs.
 
-<Tip>
-Both data and pipeline parallelism can be combined by setting
-`model_parallel=True` and using accelerate to distribute the data across the
+> [!TIP]
+> Both data and pipeline parallelism can be combined by setting
+> `model_parallel=True` and using accelerate to distribute the data across the
 GPUs.
-</Tip>
 
 ## Nanotron
 
 To evaluate a model trained with nanotron on a single gpu.
 
-<Tip warning={true}>
-Nanotron models cannot be evaluated without torchrun.
-</Tip>
+> [!WARNING]
+> Nanotron models cannot be evaluated without torchrun.
+
 
 ```bash
  torchrun --standalone --nnodes=1 --nproc-per-node=1  \
