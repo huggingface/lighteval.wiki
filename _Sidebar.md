@@ -1,15 +1,15 @@
-- Lighteval
+- [🌤️ Lighteval](Home.md)
 - Getting Started
-    - Installation
-    - Quicktour
+    - [Installation](Installation.md)
+    - [Quicktour](Quicktour.md)
 - Guides
-    - Saving results
-    - Use the Python API
-    - Adding a custom task
-    - Adding a custom Metric
-    - Using VLLM as backend
-    - Evaluate on Server
+    - [Saving results](Saving-results.md)
+    - [Use the Python API](Use-the-Python-API.md)
+    - [Adding a custom task](Adding-a-Custom-Task.md)
+    - [Adding a custom Metric](Adding-a-New-Metric.md)
+    - [Using VLLM as backend](Use-VLLM-as-backend.md)
+    - [Evaluate on Server](Evaluate-the-model-on-a-server-or-container.md)
 - API Reference
-    - Available Metrics
-    - Available Tasks
+    - [Available Metrics](Metric-List.md)
+    - [Available Tasks](Available-Tasks.md)
 
