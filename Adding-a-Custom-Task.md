@@ -1,5 +1,3 @@
-# Adding a Custom Task
-
 To add a new task, first either open an issue, to determine whether it will be
 integrated in the core evaluations of lighteval, in the extended tasks, or the
 community tasks, and add its dataset on the hub.
@@ -14,11 +12,8 @@ community tasks, and add its dataset on the hub.
 
 A popular community evaluation can move to become an extended or core evaluation over time.
 
-<Tip>
-You can find examples of custom tasks in the <a
-href="https://github.com/huggingface/lighteval/tree/main/community_tasks">community_task</a>
-directory.
-</Tip>
+> [!TIP]
+> You can find examples of custom tasks in the <a href="https://github.com/huggingface/lighteval/tree/main/community_tasks">community_task</a> directory.
 
 ## Step by step creation of a custom task
 
