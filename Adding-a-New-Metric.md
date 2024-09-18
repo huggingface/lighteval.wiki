@@ -1,5 +1,3 @@
-# Adding a New Metric
-
 First, check if you can use one of the parametrized functions in
 [src.lighteval.metrics.metrics_corpus]() or
 [src.lighteval.metrics.metrics_sample]().
