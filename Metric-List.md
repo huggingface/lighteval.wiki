@@ -1,4 +1,4 @@
-# Metrics for multiple choice tasks
+## Metrics for multiple choice tasks
 
 These metrics use log-likelihood of the different possible targets.
 - `loglikelihood_acc` (Harness): Fraction of instances where the choice with the best logprob was correct - also exists in a faster version for tasks where the possible choices include only one token (`loglikelihood_acc_single_token`)
@@ -16,14 +16,14 @@ These metrics use log-likelihood of the different possible targets.
 All these metrics also exist in a "single token" version (`loglikelihood_acc_single_token`, `loglikelihood_acc_norm_single_token`, `loglikelihood_f1_single_token`, `mcc_single_token`, `recall@2_single_token` and `mrr_single_token`). When the multichoice option compares only one token (ex: "A" vs "B" vs "C" vs "D", or "yes" vs "no"), using these metrics in the single token version will divide the time spent by the number of choices. Single token evals also include:
 - `multi_f1_numeric` (Harness, for CB): computes the f1 score of all possible choices and averages it.
 
-# Metrics for perplexity and language modeling
+## Metrics for perplexity and language modeling
 These metrics use log-likelihood of prompt.
 - `word_perplexity` (Harness): Perplexity (log probability of the input) weighted by the number of words of the sequence.
 - `byte_perplexity` (Harness): Perplexity (log probability of the input) weighted by the number of bytes of the sequence.
 - `bits_per_byte` (HELM): Average number of bits per byte according to model probabilities.
 - `log_prob` (HELM): Predicted output's average log probability (input's log prob for language modeling).
 
-# Metrics for generative tasks
+## Metrics for generative tasks
 These metrics need the model to generate an output. They are therefore slower.
 - Base:
     - `perfect_exact_match` (Harness): Fraction of instances where the prediction matches the gold exactly.
