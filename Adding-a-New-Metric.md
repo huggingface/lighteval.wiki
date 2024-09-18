@@ -4,10 +4,9 @@ First, check if you can use one of the parametrized functions in
 
 If not, you can use the `custom_task` system to register your new metric:
 
-<Tip>
-To see an example of a custom metric added along with a custom task, look at
-<a href="">the IFEval custom task</a>.
-</Tip>
+> [!TIP]
+> To see an example of a custom metric added along with a custom task, look at <a href="">the IFEval custom task</a>.
+
 
 - Create a new Python file which should contain the full logic of your metric.
 - The file also needs to start with these imports
