@@ -1,5 +1,3 @@
-# Tasks
-
 You can get a list of all the available tasks by running:
 
 ```bash
