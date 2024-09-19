@@ -58,6 +58,25 @@ accelerate launch --multi_gpu --num_processes=8 -m \
 Here, `--override_batch_size` defines the batch size per device, so the effective
 batch size will be `override_batch_size * num_gpus`.
 
+#### Pipeline parallelism
+
+To evaluate a model using pipeline parallelism on 2 or more GPUs, run:
+
+```bash
+lighteval accelerate \
+    --model_args "pretrained=gpt2,model_parallel=True" \
+    --tasks "leaderboard|truthfulqa:mc|0|0" \
+    --override_batch_size 1 \
+    --output_dir="./evals/"
+```
+
+This will automatically use accelerate to distribute the model across the GPUs.
+
+> [!TIP]
+> Both data and pipeline parallelism can be combined by setting
+> `model_parallel=True` and using accelerate to distribute the data across the
+GPUs.
+
 ### Model Arguments
 
 The `--model_args` argument takes a string representing a list of model
@@ -117,26 +136,6 @@ accelerate).
 - **add_special_tokens** (bool): Whether to add special tokens to the input sequences.
 - **multichoice_continuations_start_space** (bool): Whether to add a space at the start of each continuation in multichoice generation.
 - **subfolder** (Optional[str]): The subfolder within the model repository.
-
-
-#### Pipeline parallelism
-
-To evaluate a model using pipeline parallelism on 2 or more GPUs, run:
-
-```bash
-lighteval accelerate \
-    --model_args "pretrained=gpt2,model_parallel=True" \
-    --tasks "leaderboard|truthfulqa:mc|0|0" \
-    --override_batch_size 1 \
-    --output_dir="./evals/"
-```
-
-This will automatically use accelerate to distribute the model across the GPUs.
-
-> [!TIP]
-> Both data and pipeline parallelism can be combined by setting
-> `model_parallel=True` and using accelerate to distribute the data across the
-GPUs.
 
 ## Nanotron
 
