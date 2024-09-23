@@ -1,9 +1,11 @@
-## Saving results elsewhere
+## Saving results locally
 
-Lighteval will automatically save results and evaluation details in the directory
-set with the `--output_dir` argument. The results will be saved in
-`{output_dir}/results/{model_name}/results_{timestamp}.json`.
-[Here is an example of a result file](#example-of-a-result-file). The output path can be any [fsspec](https://filesystem-spec.readthedocs.io/en/latest/index.html) compliant path (local, s3, hf hub, gdrive, ftp, etc).
+Lighteval will automatically save results and evaluation details in the
+directory set with the `--output_dir` argument. The results will be saved in
+`{output_dir}/results/{model_name}/results_{timestamp}.json`. [Here is an
+example of a result file](#example-of-a-result-file). The output path can be
+any [fsspec](https://filesystem-spec.readthedocs.io/en/latest/index.html)
+compliant path (local, s3, hf hub, gdrive, ftp, etc).
 
 To save the details of the evaluation, you can use the `--save_details`
 argument. The details will be saved in a parquet file
@@ -35,8 +37,14 @@ import os
 
 output_dir = "evals_doc"
 model_name = "HuggingFaceH4/zephyr-7b-beta"
-timestamp = "2024-09-03T15-06-11.234678"
+timestamp = "latest"
 task = "lighteval|gsm8k|0"
+
+if timestamp == "latest":
+    path = f"{output_dir}/details/{model_org}/{model_name}/*/"
+    timestamps = glob.glob(path)
+    timestamp = sorted(timestamps)[-1].split("/")[-2]
+    print(f"Latest timestamp: {timestamp}")
 
 details_path = f"{output_dir}/details/{model_name}/{timestamp}/details_{task}_{timestamp}.parquet"
 
@@ -52,11 +60,9 @@ for detail in details:
 ```python
 from datasets import load_dataset
 
-output_dir = "evals_doc"
 results_org = "SaylorTwift"
 model_name = "HuggingFaceH4/zephyr-7b-beta"
 sanitized_model_name = model_name.replace("/", "__")
-timestamp = "2024-09-03T15-06-11.234678"
 task = "lighteval|gsm8k|0"
 public_run = False
 
