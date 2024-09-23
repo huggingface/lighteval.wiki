@@ -15,4 +15,4 @@ tasks](https://github.com/huggingface/lighteval/wiki/Adding-a-Custom-Task) and
 tailored to your needs.
 
 Seamlessly experiment, benchmark, and store your results on the Hugging Face
-Hub, S3, or locally. Empower your AI research with precision and flexibility.
+Hub, S3, or locally.
