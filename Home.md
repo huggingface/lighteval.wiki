@@ -1,13 +1,18 @@
 # 🌤️ Lighteval
 
-A lightweight framework for LLM evaluation
+**Lighteval** is your all-in-one toolkit for evaluating LLMs across multiple
+backends—whether it's
+[transformers](https://github.com/huggingface/transformers),
+[tgi](https://github.com/huggingface/text-generation-inference),
+[vllm](https://github.com/vllm-project/vllm), or
+[nanotron](https://github.com/huggingface/nanotron)—with
+ease. Dive deep into your model’s performance by saving and exploring detailed,
+sample-by-sample results to debug and see how your models stack-up.
 
-LightEval is a lightweight LLM evaluation suite that Hugging Face has been
-using internally with the recently released LLM data processing library
-datatrove and LLM training library nanotron.
+Customization at your fingertips: letting you effortlessly create [new
+tasks](https://github.com/huggingface/lighteval/wiki/Adding-a-Custom-Task) and
+[metrics](https://github.com/huggingface/lighteval/wiki/Adding-a-New-Metric)
+tailored to your needs.
 
-We're releasing it with the community in the spirit of building in the open.
-
-Even though it has been used in a variety of projects, keep in mind that parts
-of lighteval are still unstable and might break ! In case of any problem or
-question, feel free to open an issue.
+Seamlessly experiment, benchmark, and store your results on the Hugging Face
+Hub, S3, or locally. Empower your AI research with precision and flexibility.
