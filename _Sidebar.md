@@ -6,7 +6,7 @@
     - [[Save and read results|Saving-and-reading-results]]
     - [[Use the Python API|Using-the-Python-API]]
     - [[Add a custom task|Adding-a-Custom-Task]]
-    - [[Add a custom Metric|Adding-a-New-Metric]]
+    - [[Add a custom metric|Adding-a-New-Metric]]
     - [[Use VLLM as backend|Use-VLLM-as-backend]]
     - [[Evaluate on Server|Evaluate-the-model-on-a-server-or-container]]
 - API Reference
