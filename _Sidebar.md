@@ -3,11 +3,11 @@
     - [[Installation|Installation]]
     - [[Quicktour|Quicktour]]
 - Guides
-    - [[Saving and reading results|Saving-and-reading-results]]
-    - [[Using the Python API|Using-the-Python-API]]
-    - [[Adding a custom task|Adding-a-Custom-Task]]
-    - [[Adding a custom Metric|Adding-a-New-Metric]]
-    - [[Using VLLM as backend|Use-VLLM-as-backend]]
+    - [[Save and read results|Saving-and-reading-results]]
+    - [[Use the Python API|Using-the-Python-API]]
+    - [[Add a custom task|Adding-a-Custom-Task]]
+    - [[Add a custom Metric|Adding-a-New-Metric]]
+    - [[Use VLLM as backend|Use-VLLM-as-backend]]
     - [[Evaluate on Server|Evaluate-the-model-on-a-server-or-container]]
 - API Reference
     - [[Available Metrics|Metric-List]]
