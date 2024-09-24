@@ -34,7 +34,6 @@ Available arguments for `vllm` can be found in the `VLLMModelConfig`:
 
 - **pretrained** (str): HuggingFace Hub model ID name or the path to a pre-trained model to load.
 - **gpu_memory_utilisation** (float): The fraction of GPU memory to use.
-- **batch_size** (int): The batch size for model training.
 - **revision** (str): The revision of the model.
 - **dtype** (str, None): The data type to use for the model.
 - **tensor_parallel_size** (int): The number of tensor parallel units to use.
@@ -43,7 +42,10 @@ Available arguments for `vllm` can be found in the `VLLMModelConfig`:
 - **swap_space** (int): The CPU swap space size (GiB) per GPU.
 - **seed** (int): The seed to use for the model.
 - **trust_remote_code** (bool): Whether to trust remote code during model loading.
-- **use_chat_template** (bool): Whether to use the chat template or not.
 - **add_special_tokens** (bool): Whether to add special tokens to the input sequences.
 - **multichoice_continuations_start_space** (bool): Whether to add a space at the start of each continuation in multichoice generation.
-- **subfolder** (Optional[str]): The subfolder within the model repository.
+
+> [!WARNING]
+> In the case of OOM issues, you might need to reduce the context size of the
+> model as well as reduce the `gpu_memory_utilisation` parameter.
+
