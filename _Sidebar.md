@@ -3,7 +3,7 @@
     - [[Installation|Installation]]
     - [[Quicktour|Quicktour]]
 - Guides
-    - [[Saving results|Saving-results]]
+    - [[Saving and reading results|Saving-and-reading-results]]
     - [[Use the Python API|Use-the-Python-API]]
     - [[Adding a custom task|Adding-a-Custom-Task]]
     - [[Adding a custom Metric|Adding-a-New-Metric]]
