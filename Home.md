@@ -12,7 +12,7 @@ sample-by-sample results to debug and see how your models stack-up.
 Customization at your fingertips: letting you effortlessly create [new
 tasks](https://github.com/huggingface/lighteval/wiki/Adding-a-Custom-Task) and
 [metrics](https://github.com/huggingface/lighteval/wiki/Adding-a-New-Metric)
-tailored to your needs.
+tailored to your needs, or browsing all our existing tasks and metrics.
 
 Seamlessly experiment, benchmark, and store your results on the Hugging Face
 Hub, S3, or locally.
