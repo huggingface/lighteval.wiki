@@ -7,6 +7,7 @@ pip install lighteval
 ```
 
 ## From source
+Source install is mostly for people who intend to develop on `lighteval`
 
 ```bash
 git clone https://github.com/huggingface/lighteval.git
@@ -14,7 +15,7 @@ cd lighteval
 pip install -e .
 ```
 
-### Extras
+## Extras
 
 Lighteval has optional dependencies that you can install by specifying the
 appropriate extras group.
