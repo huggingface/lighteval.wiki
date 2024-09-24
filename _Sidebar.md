@@ -4,7 +4,7 @@
     - [[Quicktour|Quicktour]]
 - Guides
     - [[Saving and reading results|Saving-and-reading-results]]
-    - [[Use the Python API|Use-the-Python-API]]
+    - [[Using the Python API|Using-the-Python-API]]
     - [[Adding a custom task|Adding-a-Custom-Task]]
     - [[Adding a custom Metric|Adding-a-New-Metric]]
     - [[Using VLLM as backend|Use-VLLM-as-backend]]
