@@ -8,6 +8,12 @@ If not, you can use the `custom_task` system to register your new metric:
 > To see an example of a custom metric added along with a custom task, look at <a href="">the IFEval custom task</a>.
 
 
+> [!WARNING]
+> To contribute your custom metric to the lighteval repo, you would first need
+> to install the required dev dependencies by running `pip install -e .[dev]`
+> and then run `pre-commit install` to install the pre-commit hooks.
+
+
 - Create a new Python file which should contain the full logic of your metric.
 - The file also needs to start with these imports
 
@@ -82,3 +88,4 @@ if __name__ == "__main__":
 
 You can then give your custom metric to lighteval by using `--custom-tasks
 path_to_your_file` when launching it.
+

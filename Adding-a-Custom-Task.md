@@ -17,6 +17,11 @@ A popular community evaluation can move to become an extended or core evaluation
 
 ## Step by step creation of a custom task
 
+> [!WARNING]
+> To contribute your custom metric to the lighteval repo, you would first need
+> to install the required dev dependencies by running `pip install -e .[dev]`
+> and then run `pre-commit install` to install the pre-commit hooks.
+
 First, create a python file under the `community_tasks` directory.
 
 You need to define a prompt function that will convert a line from your
