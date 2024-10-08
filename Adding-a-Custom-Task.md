@@ -44,7 +44,7 @@ def prompt_fn(line, task_name: str = None):
 ```
 
 Then, you need to choose a metric, you can either use an existing one (defined
-in `lighteval/metrics/metrics.py`) or [create a custom one](./adding_new_metric).
+in `lighteval/metrics/metrics.py`) or [create a custom one](./Adding-a-New-Metric)).
 
 ```python
 custom_metric = SampleLevelMetric(
