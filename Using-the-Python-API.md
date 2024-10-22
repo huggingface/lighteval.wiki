@@ -10,6 +10,7 @@ import lighteval
 from lighteval.logging.evaluation_tracker import EvaluationTracker
 from lighteval.models.model_config import VLLMModelConfig
 from lighteval.pipeline import ParallelismManager, Pipeline, PipelineParameters
+from lighteval.utils.utils import EnvConfig
 from lighteval.utils.imports import is_accelerate_available
 
 if is_accelerate_available():
