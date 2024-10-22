@@ -10,18 +10,28 @@ import lighteval
 from lighteval.logging.evaluation_tracker import EvaluationTracker
 from lighteval.models.model_config import VLLMModelConfig
 from lighteval.pipeline import ParallelismManager, Pipeline, PipelineParameters
+from lighteval.utils.imports import is_accelerate_available
 
+if is_accelerate_available():
+    from accelerate import Accelerator, InitProcessGroupKwargs
+    accelerator = Accelerator(kwargs_handlers=[InitProcessGroupKwargs(timeout=timedelta(seconds=3000))])
+else:
+    accelerator = None
 
 def main():
     evaluation_tracker = EvaluationTracker(
         output_dir="./results",
         save_details=True,
         push_to_hub=True,
-        hub_results_org="SaylorTwift",
+        hub_results_org="your user name",
     )
 
     pipeline_params = PipelineParameters(
         launcher_type=ParallelismManager.ACCELERATE,
+        env_config=EnvConfig(cache_dir="tmp/"),
+        # Remove the 2 parameters below once your configuration is tested
+        override_batch_size=1,
+        max_samples=10 
     )
 
     model_config = VLLMModelConfig(
