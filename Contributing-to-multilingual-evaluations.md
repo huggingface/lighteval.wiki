@@ -32,7 +32,7 @@ To contribute, you'll need to
         sentence_space=" ",
         colon=":",
         # The first characters of your alphabet used in enumerations, if different from English
-        indices=["a", "b", "c", ...]
+        indices=["A", "B", "C", ...]
     )
 ```
 
