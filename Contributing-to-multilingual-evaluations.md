@@ -4,7 +4,7 @@ We define 19 `literals`, basic keywords or punctuation signs used when creating 
 
 We welcome translations in your language!
 
-To contribute, you'll need to 
+To contribute, you'll need to
 1. Open the [translation_literals](https://github.com/huggingface/lighteval/blob/main/src/lighteval/tasks/templates/utils/translation_literals.py) file
 2. Edit the file to add or expand the literal for your language of interest. 
 
@@ -42,7 +42,7 @@ To contribute, you'll need to
 
 You should first read our guide on [[Adding-a-Custom-Task]], to better understand the different parameters we use. 
 
-Then, you should take a look at the current [multilingual tasks](https://github.com/huggingface/lighteval/blob/main/src/lighteval/tasks/multilingual/tasks.py) file, to understand how they are defined. For multilingual evaluations the prompt_function should be implemented by language-adapted template. The template, will take care of correct formatting, correct and consistent usage of languages adjusted prompt anchors (e.g Question/Answer) and punctuation.
+Then, you should take a look at the current [multilingual tasks](https://github.com/huggingface/lighteval/blob/main/src/lighteval/tasks/multilingual/tasks.py) file, to understand how they are defined. For multilingual evaluations the `prompt_function` should be implemented by language-adapted template. The template will take care of correct formatting, correct and consistent usage of language adjusted prompt anchors (e.g Question/Answer) and punctuation.
 
 Browse the list of all templates [here](https://github.com/huggingface/lighteval/tree/main/src/lighteval/tasks/templates) to see which are the most adapted to your own task.
 
