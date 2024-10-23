@@ -42,7 +42,7 @@ To contribute, you'll need to
 
 You should first read our guide on [[Adding-a-Custom-Task]], to better understand the different parameters we use. 
 
-Then, you should take a look at the current [multilingual tasks](https://github.com/huggingface/lighteval/blob/main/src/lighteval/tasks/multilingual/tasks.py) file, to understand how they are defined. For multilingual evaluations, some of these parameters can be taken care of by language-adapted templates: the prompt function, its input, the adapter (which maps the dataset row to the prompt function input).
+Then, you should take a look at the current [multilingual tasks](https://github.com/huggingface/lighteval/blob/main/src/lighteval/tasks/multilingual/tasks.py) file, to understand how they are defined. For multilingual evaluations the prompt_function should be implemented by language-adapted template. The template, will take care of correct formatting, correct and consistent usage of languages adjusted prompt anchors (e.g Question/Answer) and punctuation.
 
 Browse the list of all templates [here](https://github.com/huggingface/lighteval/tree/main/src/lighteval/tasks/templates) to see which are the most adapted to your own task.
 
@@ -67,12 +67,13 @@ your_tasks = [
                 loglikelihood_acc_metric(normalization=LogProbCharNorm()),
             ],
         ),
-        # In this function, you choose which template to follow and for which language
+        # In this function, you choose which template to follow and for which language and formulation
         prompt_function=get_template_prompt_function(
             language=language,
             # then use the adapter to define the mapping between the 
-            # keys of the template (left), and the keys of your dataset 
+            # keys of the template (left), and the keys of your dataset
             # (right)
+            # To know which template keys are required and available, consult the appropriate adapter type and doc-string.
             adapter=lambda line: {
                 "key": line["relevant_key"],
                 ...
@@ -95,5 +96,9 @@ your_tasks = [
 ]
 ```
 4. then, you can go back to the guide to test if your task is correctly implemented!
+
+> [!TIP]
+> All `LightevalTaskConfig` parameters are strongly typed, including the inputs to the template function. Make sure to take advantage of your IDE's functionality to make it easier to correctly fill these parameters.
+
 
 Once everything is good, open a PR, and we'll be happy to review it!
