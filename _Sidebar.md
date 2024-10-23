@@ -9,7 +9,7 @@
     - [[Add a custom metric|Adding-a-New-Metric]]
     - [[Use VLLM as backend|Use-VLLM-as-backend]]
     - [[Evaluate on Server|Evaluate-the-model-on-a-server-or-container]]
-    - [[Contributing a multilingual evaluation|Contributing-a-multilingual-evaluation]]
+    - [[Contributing to multilingual evaluations|Contributing-to-multilingual-evaluations]]
 - API Reference
     - [[Available Metrics|Metric-List]]
     - [[Available Tasks|Available-Tasks]]
