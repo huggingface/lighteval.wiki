@@ -1,6 +1,6 @@
 ## Contributing a small translation
 
-We define 19 `literals`, basic keywords or punctuation signs used when creating evaluation prompts in an automatic manner, such as `yes`, `no`, `because, etc.
+We define 19 `literals`, basic keywords or punctuation signs used when creating evaluation prompts in an automatic manner, such as `yes`, `no`, `because`, etc.
 
 We welcome translations in your language!
 
