@@ -73,7 +73,8 @@ your_tasks = [
             # then use the adapter to define the mapping between the 
             # keys of the template (left), and the keys of your dataset
             # (right)
-            # To know which template keys are required and available, consult the appropriate adapter type and doc-string.
+            # To know which template keys are required and available,
+            # consult the appropriate adapter type and doc-string.
             adapter=lambda line: {
                 "key": line["relevant_key"],
                 ...
