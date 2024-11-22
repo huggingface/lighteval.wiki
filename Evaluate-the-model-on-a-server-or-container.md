@@ -4,7 +4,7 @@ to the server. The command is the same as before, except you specify a path to
 a yaml config file (detailed below):
 
 ```
-python run_evals_accelerate.py \
+lighteval accelerate \
     --model_config_path="/path/to/config/file"\
     --tasks <task parameters> \
     --output_dir output_dir
